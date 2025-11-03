@@ -1,0 +1,88 @@
+
+h1, h2, h3 {
+  font-family: 'Century Gothic', sans-serif;
+}
+
+h1 {
+  color: #9A3F3F;
+  font-size: 28px;
+  font-weight: 900;
+}
+h2 {
+  color: #9A3F3F;
+  font-size: 20px;
+  font-weight: 900;
+}
+p {
+  color: #C1856D;
+  font-size: 14px;
+  font-weight: 900;
+  padding: 20px;
+}
+
+li{display: inline;
+}
+
+ul{
+display: inline;
+text-align: center;
+padding: 0;}
+
+
+body {
+  background: #E6CFA9;
+  color: #100904;
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  font-weight: lighter;
+  text-align: center;
+}
+a{color: #C1856D;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+a:hover {
+  color: black;
+}
+
+.card-white {
+  background-color: white;
+  padding: 40px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  border-radius: 30px;
+  margin: 25px auto;
+  text-align: center;
+  width: 300px;
+}
+.img-circle{
+  border-radius: 50%;
+}
+
+.btn-red{
+  background-color: #9A3F3F;
+  color: white;
+  padding: 15px;
+  border-radius: 4px;
+  margin: 5px;}
+
+  @media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
